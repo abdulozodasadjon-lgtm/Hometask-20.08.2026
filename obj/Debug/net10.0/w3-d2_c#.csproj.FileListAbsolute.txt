@@ -1,0 +1,14 @@
+C:\Users\hp\Desktop\w3-d2_c#\obj\Debug\net10.0\w3-d2_c#.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\Desktop\w3-d2_c#\obj\Debug\net10.0\w3-d2_c#.AssemblyInfoInputs.cache
+C:\Users\hp\Desktop\w3-d2_c#\obj\Debug\net10.0\w3-d2_c#.AssemblyInfo.cs
+C:\Users\hp\Desktop\w3-d2_c#\obj\Debug\net10.0\w3-d2_c#.csproj.CoreCompileInputs.cache
+C:\Users\hp\Desktop\w3-d2_c#\bin\Debug\net10.0\w3-d2_c#.exe
+C:\Users\hp\Desktop\w3-d2_c#\bin\Debug\net10.0\w3-d2_c#.deps.json
+C:\Users\hp\Desktop\w3-d2_c#\bin\Debug\net10.0\w3-d2_c#.runtimeconfig.json
+C:\Users\hp\Desktop\w3-d2_c#\bin\Debug\net10.0\w3-d2_c#.dll
+C:\Users\hp\Desktop\w3-d2_c#\bin\Debug\net10.0\w3-d2_c#.pdb
+C:\Users\hp\Desktop\w3-d2_c#\obj\Debug\net10.0\w3-d2_c#.dll
+C:\Users\hp\Desktop\w3-d2_c#\obj\Debug\net10.0\refint\w3-d2_c#.dll
+C:\Users\hp\Desktop\w3-d2_c#\obj\Debug\net10.0\w3-d2_c#.pdb
+C:\Users\hp\Desktop\w3-d2_c#\obj\Debug\net10.0\w3-d2_c#.genruntimeconfig.cache
+C:\Users\hp\Desktop\w3-d2_c#\obj\Debug\net10.0\ref\w3-d2_c#.dll
